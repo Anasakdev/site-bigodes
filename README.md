@@ -1,73 +1,55 @@
-# React + TypeScript + Vite
+# Bigode's Tech - Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bem-vindo ao repositório oficial da landing page da **Bigode's Tech**, uma empresa focada em entregar serviços de suporte técnico, infraestrutura e consultoria de tecnologia em alto nível.
 
-Currently, two official plugins are available:
+## 🚀 Sobre o Projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Este projeto consiste na página web principal (Landing Page) da empresa, desenvolvida para apresentar os serviços oferecidos, depoimentos de clientes, informações de contato e a equipe por trás das operações. O design foi pensado para garantir uma interface moderna, rápida e com excelente usabilidade.
 
-## React Compiler
+## 🛠️ Tecnologias Utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O projeto foi construído utilizando as ferramentas e práticas mais modernas de desenvolvimento web:
 
-## Expanding the ESLint configuration
+- **[React](https://react.dev/)** + **[TypeScript](https://www.typescriptlang.org/)**: Interface de usuário reativa com tipagem estática.
+- **[Vite](https://vitejs.dev/)**: Ferramenta de build e servidor de desenvolvimento extremamente rápido.
+- **[Tailwind CSS](https://tailwindcss.com/)**: Framework CSS utilitário para uma estilização ágil e padronizada.
+- **[Framer Motion](https://www.framer.com/motion/)**: Biblioteca para criação de animações fluidas e interativas.
+- **[Phosphor Icons](https://phosphoricons.com/)** & **[Lucide React](https://lucide.dev/)**: Conjuntos de ícones de alta qualidade.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## ⚙️ Como executar o projeto localmente
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Siga os passos abaixo para rodar o projeto na sua máquina:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Pré-requisitos
+Certifique-se de ter o [Node.js](https://nodejs.org/) (versão 18+ recomendada) instalado.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 1. Clonar o repositório
+```bash
+git clone https://github.com/Anasakdev/site-bigodes.git
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### 2. Acessar a pasta do projeto
+```bash
+cd site-bigodes
 ```
+
+### 3. Instalar as dependências
+```bash
+npm install
+```
+
+### 4. Iniciar o servidor de desenvolvimento
+```bash
+npm run dev
+```
+
+O site estará acessível no seu navegador pelo endereço local padrão, geralmente: `http://localhost:5173`.
+
+## 👨‍💻 Equipe e Liderança
+
+- **Ana Beatriz Almeida** - CEO e Analista de Sistemas Jr. Responsável pelo atendimento ao cliente e administração.
+- **Carlos Eduardo Rodrigues** - CEO e Analista de Sistemas Sênior. Especialista em infraestrutura e suporte técnico avançado (N3).
+
+---
+
+&copy; Bigodes Tech - Soluções Tecnológicas. Todos os direitos reservados.
